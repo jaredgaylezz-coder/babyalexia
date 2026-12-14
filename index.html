@@ -1,0 +1,1130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Wifey BAB 🌷</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", sans-serif;
+    background: linear-gradient(135deg, #ffe0ee, #fff3f8, #ffcce2);
+    color: #a33f6c;
+    overflow-x: hidden;
+}
+
+button {
+    cursor: pointer;
+    font-family: inherit;
+    border: none;
+}
+
+.background-hearts {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.heart-float {
+    position: absolute;
+    bottom: -40px;
+    animation: floatUp linear forwards;
+    opacity: .6;
+}
+
+@keyframes floatUp {
+    0% {
+        transform: translateY(0) rotate(0);
+        opacity: 0;
+    }
+    15% {
+        opacity: .7;
+    }
+    100% {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+.container {
+    position: relative;
+    z-index: 2;
+    max-width: 950px;
+    width: 100%;
+    margin: auto;
+    padding: 25px 18px 60px;
+    text-align: center;
+}
+
+.tag {
+    display: inline-block;
+    padding: 10px 22px;
+    background: white;
+    border-radius: 30px;
+    color: #d64d87;
+    box-shadow: 0 5px 15px #f5b4d0;
+}
+
+h1 {
+    font-size: clamp(2rem, 6vw, 3.5rem);
+    color: #d64d87;
+    margin: 20px 0;
+    text-shadow: 2px 3px 8px #ffc4dc;
+}
+
+.subtitle {
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+}
+
+.section-title {
+    font-size: 1.8rem;
+    color: #d64d87;
+    margin: 30px 0 10px;
+}
+
+.intro {
+    max-width: 700px;
+    margin: 15px auto;
+    line-height: 1.8;
+    font-size: 1.05rem;
+}
+
+.main-button {
+    padding: 14px 28px;
+    border-radius: 35px;
+    color: white;
+    font-weight: bold;
+    font-size: 1rem;
+    background: linear-gradient(135deg, #f27caf, #d64d87);
+    box-shadow: 0 6px 15px #e9a2c3;
+    transition: .3s;
+    margin: 10px;
+}
+
+.main-button:hover {
+    transform: translateY(-4px) scale(1.04);
+    box-shadow: 0 10px 20px #e9a2c3;
+}
+
+.flower-scene {
+    height: 230px;
+    margin: 20px auto;
+    position: relative;
+    max-width: 500px;
+    overflow: hidden;
+}
+
+.lily {
+    position: absolute;
+    width: 120px;
+    height: 160px;
+    bottom: 0;
+    transform-origin: bottom center;
+    animation: sway 4s ease-in-out infinite;
+}
+
+.lily:nth-child(1) {
+    left: 12%;
+    transform: scale(.8);
+}
+
+.lily:nth-child(2) {
+    left: 38%;
+    animation-delay: .6s;
+}
+
+.lily:nth-child(3) {
+    right: 12%;
+    transform: scale(.85);
+    animation-delay: 1s;
+}
+
+@keyframes sway {
+    0%, 100% {
+        rotate: -5deg;
+    }
+    50% {
+        rotate: 6deg;
+    }
+}
+
+.flower-petal {
+    position: absolute;
+    width: 42px;
+    height: 78px;
+    left: 39px;
+    top: 12px;
+    border-radius: 60% 60% 45% 45%;
+    background: linear-gradient(to bottom, #ffb7d4, #f56ca8, #d83e85);
+    transform-origin: bottom center;
+    box-shadow: inset 4px 4px 9px #ffd9e9;
+}
+
+.flower-petal:nth-child(1) {
+    transform: rotate(-55deg);
+}
+
+.flower-petal:nth-child(2) {
+    transform: rotate(-28deg);
+}
+
+.flower-petal:nth-child(3) {
+    transform: rotate(0deg);
+}
+
+.flower-petal:nth-child(4) {
+    transform: rotate(28deg);
+}
+
+.flower-petal:nth-child(5) {
+    transform: rotate(55deg);
+}
+
+.flower-petal:nth-child(6) {
+    transform: rotate(90deg) scale(.8);
+}
+
+.flower-center {
+    position: absolute;
+    top: 55px;
+    left: 52px;
+    width: 18px;
+    height: 18px;
+    background: #ffd86b;
+    border-radius: 50%;
+    box-shadow: 0 0 12px #ffe48b;
+}
+
+.flower-stem {
+    position: absolute;
+    width: 7px;
+    height: 100px;
+    background: #7ba86d;
+    bottom: 0;
+    left: 59px;
+    border-radius: 10px;
+}
+
+.flower-leaf {
+    position: absolute;
+    width: 40px;
+    height: 20px;
+    bottom: 45px;
+    left: 25px;
+    background: #85b87b;
+    border-radius: 100% 0 100% 0;
+    transform: rotate(20deg);
+}
+
+.flower-leaf.right {
+    left: 60px;
+    transform: rotate(65deg);
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+    margin-top: 25px;
+}
+
+.card {
+    background: rgba(255, 255, 255, .9);
+    border: 2px solid #ffd1e3;
+    border-radius: 22px;
+    padding: 25px 18px;
+    box-shadow: 0 6px 18px rgba(214, 77, 135, .12);
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px #f6bdd7;
+}
+
+.card h3 {
+    margin-bottom: 12px;
+    color: #d64d87;
+}
+
+.card p {
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+
+.card button {
+    background: #f47eaf;
+    color: white;
+    padding: 11px 18px;
+    border-radius: 25px;
+    font-weight: bold;
+}
+
+.card button:hover {
+    background: #d64d87;
+}
+
+.message-box {
+    display: none;
+    margin: 30px auto;
+    max-width: 700px;
+    background: white;
+    border: 2px solid #ffc2dd;
+    border-radius: 25px;
+    padding: 30px 25px;
+    box-shadow: 0 10px 30px #f3b4d0;
+    animation: pop .5s ease;
+    line-height: 1.9;
+}
+
+.message-box.show {
+    display: block;
+}
+
+@keyframes pop {
+    from {
+        transform: scale(.7);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.message-box h2 {
+    color: #d64d87;
+    margin-bottom: 15px;
+}
+
+.close-button {
+    background: #f47eaf;
+    color: white;
+    padding: 10px 22px;
+    border-radius: 25px;
+    margin-top: 20px;
+}
+
+.letter-heart {
+    max-width: 650px;
+    margin: 40px auto 30px;
+    padding: 35px 30px;
+    background: #fff1f7;
+    border: 3px solid #ffb5d3;
+    border-radius: 35px;
+    box-shadow: 0 8px 25px #f4b3d0;
+}
+
+.letter-heart h2 {
+    color: #d64d87;
+    margin-bottom: 20px;
+}
+
+.letter-heart p {
+    line-height: 1.9;
+    margin-top: 15px;
+    text-align: left;
+}
+
+.hidden {
+    display: none !important;
+}
+
+.progress {
+    margin: 25px auto;
+    max-width: 500px;
+    background: white;
+    border-radius: 25px;
+    height: 18px;
+    overflow: hidden;
+    border: 2px solid #ffc5dd;
+}
+
+.progress-bar {
+    width: 0%;
+    height: 100%;
+    background: linear-gradient(to right, #ffb5d3, #d64d87);
+    transition: width .5s;
+}
+
+.progress-text {
+    margin: 10px;
+    font-weight: bold;
+}
+
+.finale {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 20;
+    background: radial-gradient(circle, #fff7fb, #ffc7df, #f58bb8);
+    overflow: hidden;
+    text-align: center;
+    padding: 20px;
+}
+
+.finale.active {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.finale h1,
+.finale p {
+    position: relative;
+    z-index: 5;
+    opacity: 0;
+    animation: textReveal 1.5s ease forwards;
+}
+
+.finale h1 {
+    color: #c92d73;
+    font-size: clamp(2rem, 6vw, 4rem);
+}
+
+.finale p {
+    font-size: 1.15rem;
+    color: #a83269;
+    margin: 10px;
+    animation-delay: 1s;
+}
+
+@keyframes textReveal {
+    to {
+        opacity: 1;
+    }
+}
+
+.assembly-stage {
+    position: relative;
+    width: 100%;
+    max-width: 750px;
+    height: 390px;
+    margin: 10px auto;
+}
+
+.assembly-petal {
+    position: absolute;
+    width: 25px;
+    height: 48px;
+    left: 50%;
+    top: 50%;
+    border-radius: 70% 70% 45% 45%;
+    background: linear-gradient(to bottom, #fff0f8, #ff8ec2, #d83e85);
+    box-shadow: 0 0 15px #ffb5d3;
+    opacity: 0;
+    transform: translate(-50%, -50%);
+    animation: petalAssemble 2.8s cubic-bezier(.2,.8,.2,1) forwards;
+}
+
+@keyframes petalAssemble {
+    0% {
+        opacity: 0;
+        left: var(--startX);
+        top: var(--startY);
+        transform: translate(-50%, -50%) rotate(var(--startRotate)) scale(.3);
+    }
+    20% {
+        opacity: 1;
+    }
+    65% {
+        left: var(--midX);
+        top: var(--midY);
+        transform: translate(-50%, -50%) rotate(var(--midRotate)) scale(1.2);
+    }
+    100% {
+        opacity: 1;
+        left: var(--endX);
+        top: var(--endY);
+        transform: translate(-50%, -50%) rotate(var(--endRotate)) scale(1);
+    }
+}
+
+.blooming-lily {
+    position: absolute;
+    width: 170px;
+    height: 260px;
+    left: var(--flowerX);
+    bottom: 0;
+    transform: translateX(-50%) scale(0);
+    transform-origin: bottom center;
+    opacity: 0;
+    z-index: 3;
+    animation: lilyGrow 1.8s ease-out forwards;
+    animation-delay: 2.9s;
+}
+
+@keyframes lilyGrow {
+    0% {
+        transform: translateX(-50%) scale(0) rotate(-25deg);
+        opacity: 0;
+    }
+    60% {
+        transform: translateX(-50%) scale(1.15) rotate(8deg);
+        opacity: 1;
+    }
+    100% {
+        transform: translateX(-50%) scale(1) rotate(0);
+        opacity: 1;
+    }
+}
+
+.blooming-lily .flower-stem {
+    height: 150px;
+    width: 10px;
+    left: 80px;
+    background: linear-gradient(to right, #5d9758, #94c47e);
+}
+
+.blooming-lily .flower-leaf {
+    width: 65px;
+    height: 35px;
+    bottom: 60px;
+    left: 25px;
+}
+
+.blooming-lily .flower-leaf.right {
+    left: 85px;
+}
+
+.blooming-lily .flower-petal {
+    width: 60px;
+    height: 120px;
+    left: 55px;
+    top: 25px;
+    background: linear-gradient(to bottom, #fff0f8, #ff9ecb, #e74491);
+    box-shadow: inset 8px 8px 15px #fff0f7, 0 0 15px #ffb5d3;
+    opacity: 0;
+    animation: petalsOpen 1.3s ease forwards;
+    animation-delay: 3.1s;
+}
+
+.blooming-lily .flower-petal:nth-child(1) {
+    transform: rotate(-55deg);
+}
+
+.blooming-lily .flower-petal:nth-child(2) {
+    transform: rotate(-28deg);
+}
+
+.blooming-lily .flower-petal:nth-child(3) {
+    transform: rotate(0deg);
+}
+
+.blooming-lily .flower-petal:nth-child(4) {
+    transform: rotate(28deg);
+}
+
+.blooming-lily .flower-petal:nth-child(5) {
+    transform: rotate(55deg);
+}
+
+.blooming-lily .flower-petal:nth-child(6) {
+    transform: rotate(90deg) scale(.8);
+}
+
+@keyframes petalsOpen {
+    0% {
+        opacity: 0;
+        transform: scale(.1) rotate(0);
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+.blooming-lily .flower-center {
+    width: 25px;
+    height: 25px;
+    left: 73px;
+    top: 95px;
+    opacity: 0;
+    animation: centerGlow 1s ease forwards;
+    animation-delay: 4s;
+}
+
+@keyframes centerGlow {
+    to {
+        opacity: 1;
+        box-shadow: 0 0 25px #ffe48b, 0 0 50px #ffb5d3;
+    }
+}
+
+.final-message {
+    position: relative;
+    z-index: 5;
+    opacity: 0;
+    animation: textReveal 1.5s ease forwards;
+    animation-delay: 4.5s;
+    color: #a83269;
+    max-width: 700px;
+    margin: 10px auto;
+}
+
+.final-message h2 {
+    color: #c92d73;
+    margin-bottom: 15px;
+}
+
+.final-message p {
+    margin: 10px;
+    line-height: 1.8;
+}
+
+.final-close {
+    position: relative;
+    z-index: 5;
+    margin-top: 15px;
+    padding: 12px 25px;
+    border-radius: 30px;
+    background: #d64d87;
+    color: white;
+    font-weight: bold;
+}
+
+.falling-petal {
+    position: absolute;
+    top: -50px;
+    animation: falling linear forwards;
+    pointer-events: none;
+    z-index: 1;
+}
+
+@keyframes falling {
+    0% {
+        transform: translateY(-20px) rotate(0deg);
+        opacity: 0;
+    }
+    15% {
+        opacity: .8;
+    }
+    100% {
+        transform: translateY(110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+footer {
+    margin-top: 45px;
+    color: #d64d87;
+    font-weight: bold;
+}
+</style>
+</head>
+
+<body>
+
+<div class="background-hearts" id="backgroundHearts"></div>
+
+<div class="container">
+
+    <div class="tag">A Little Surprise for My Wifey ♡</div>
+
+    <h1>For My Wifey, Alexia Belle 🌷</h1>
+
+    <p class="subtitle">From your BAB, with love and a little pink magic 💗</p>
+
+    <div class="flower-scene">
+        <div class="lily">
+            <div class="flower-stem"></div>
+            <div class="flower-leaf"></div>
+            <div class="flower-leaf right"></div>
+            <div class="flower-petal"></div>
+            <div class="flower-petal"></div>
+            <div class="flower-petal"></div>
+            <div class="flower-petal"></div>
+            <div class="flower-petal"></div>
+            <div class="flower-petal"></div>
+            <div class="flower-center"></div>
+        </div>
+
+        <div class="lily">
+            <div class="flower-stem"></div>
+            <div class="flower-leaf"></div>
+            <div class="flower-leaf right"></div>
+            <div class="flower-petal"></div>
+            <div class="flower-petal"></div>
+            <div class="flower-petal"></div>
+            <div class="flower-petal"></div>
+            <div class="flower-petal"></div>
+            <div class="flower-petal"></div>
+            <div class="flower-center"></div>
+        </div>
+
+        <div class="lily">
+            <div class="flower-stem"></div>
+            <div class="flower-leaf"></div>
+            <div class="flower-leaf right"></div>
+            <div class="flower-petal"></div>
+            <div class="flower-petal"></div>
+            <div class="flower-petal"></div>
+            <div class="flower-petal"></div>
+            <div class="flower-petal"></div>
+            <div class="flower-petal"></div>
+            <div class="flower-center"></div>
+        </div>
+    </div>
+
+    <p class="intro">
+        I made this little website for you, Wifey. Every surprise here is a reminder
+        that you matter to me, and that I want to keep learning, understanding,
+        and growing with you. 💗
+    </p>
+
+    <button class="main-button" onclick="openGift()">
+        Open Your Little Gift 💌
+    </button>
+
+    <div id="giftMessage" class="message-box">
+        <h2>Hi, My Wifey BAB 💗</h2>
+        <p>
+            I made this just for you, Alexia Belle. I hope this little website
+            brings a smile to your face and reminds you how special you are.
+            There are more little surprises waiting for you below. 🌷
+        </p>
+        <button class="main-button" onclick="showLetter()">
+            Read My Letter 💌
+        </button>
+    </div>
+
+    <div id="letter" class="letter-heart hidden">
+
+        <h2>My Heartfelt Letter to You 💗</h2>
+
+        <p>
+            My Wifey, Alexia Belle,
+        </p>
+
+        <p>
+            I hope you will acknowledge what I felt, because I am afraid of losing you.
+            I also get scared thinking about what could happen if I keep letting my
+            feelings build up instead of talking about them properly.
+        </p>
+
+        <p>
+            Personally, I can get jealous faster than you might expect. I know that
+            these feelings are mine to understand and handle, and I don't want them
+            to become something that makes you feel pressured or uncomfortable.
+        </p>
+
+        <p>
+            I hope you will consider how I feel, just as I want to understand
+            and consider your feelings too. I want us to communicate calmly,
+            listen to each other, and be honest without hurting one another.
+        </p>
+
+        <p>
+            I'm sorry for the moments when I didn't express myself the right way.
+            I want to keep improving, be more patient, and show you through my
+            actions that I care about your happiness and peace.
+        </p>
+
+        <p>
+            You deserve kindness, respect, trust, and understanding. I want to
+            make more beautiful memories with you while we both continue to grow
+            and learn from each other.
+        </p>
+
+        <p>
+            Thank you for being my special person, BAB. I made this website
+            with care, and I hope it makes you feel appreciated. 🌷
+        </p>
+
+        <p>
+            Always your BAB,
+        </p>
+
+        <p>
+            <strong>For my Wifey, Alexia Belle ♡</strong>
+        </p>
+
+        <button class="main-button" onclick="showAfterLetter()">
+            Continue to Your Surprises ✨
+        </button>
+
+    </div>
+
+    <div id="surprises" class="hidden">
+
+        <h2 class="section-title">Nine Little Surprises for You 🌸</h2>
+
+        <p class="intro">
+            Open each one to discover a small message made just for you.
+            Open all nine to unlock the final lily animation. 💗
+        </p>
+
+        <div class="progress">
+            <div class="progress-bar" id="progressBar"></div>
+        </div>
+
+        <p class="progress-text" id="progressText">
+            0 of 9 surprises opened ♡
+        </p>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>💌 A Little Apology</h3>
+                <p>A gentle reminder that I want to do better.</p>
+                <button onclick="visit('apology')">Open Surprise</button>
+            </div>
+
+            <div class="card">
+                <h3>🌷 Lily Garden</h3>
+                <p>A tiny imaginary garden filled with pink lilies.</p>
+                <button onclick="visit('garden')">Open Surprise</button>
+            </div>
+
+            <div class="card">
+                <h3>💖 Reasons You Matter</h3>
+                <p>A few little reasons why you're special to me.</p>
+                <button onclick="visit('reasons')">Open Surprise</button>
+            </div>
+
+            <div class="card">
+                <h3>🫂 Virtual Hug</h3>
+                <p>A warm little message for whenever you need comfort.</p>
+                <button onclick="visit('hug')">Open Surprise</button>
+            </div>
+
+            <div class="card">
+                <h3>🤞 My Promises</h3>
+                <p>Some promises about listening, patience, and respect.</p>
+                <button onclick="visit('promises')">Open Surprise</button>
+            </div>
+
+            <div class="card">
+                <h3>💗 When I Miss You</h3>
+                <p>A sweet message for the moments we're apart.</p>
+                <button onclick="visit('missyou')">Open Surprise</button>
+            </div>
+
+            <div class="card">
+                <h3>💕 Love Meter</h3>
+                <p>A silly little meter with a big pink number.</p>
+                <button onclick="visit('meter')">Open Surprise</button>
+            </div>
+
+            <div class="card">
+                <h3>🌸 Flower Message</h3>
+                <p>A little flower message just for you.</p>
+                <button onclick="visit('flower')">Open Surprise</button>
+            </div>
+
+            <div class="card">
+                <h3>✨ Pink Magic</h3>
+                <p>One more tiny bit of magic for BAB.</p>
+                <button onclick="visit('magic')">Open Surprise</button>
+            </div>
+
+        </div>
+
+        <div id="surpriseMessage" class="message-box">
+            <h2 id="messageTitle"></h2>
+            <p id="messageContent"></p>
+            <button class="close-button" onclick="closeMessage()">
+                Close ♡
+            </button>
+        </div>
+
+        <p class="intro" style="margin-top:35px;">
+            Open all nine surprises to unlock your final lily animation, Wifey. 🌷
+        </p>
+
+    </div>
+
+    <footer>
+        Made with love by your BAB, for Alexia Belle ♡
+    </footer>
+
+</div>
+
+<div class="finale" id="finale">
+
+    <h1>For My Wifey, Alexia Belle 🌷</h1>
+
+    <p>
+        BAB made one special pink lily just for you. Watch every petal fly in and form your flower. ♡
+    </p>
+
+    <div class="assembly-stage" id="assemblyStage">
+
+        <div class="blooming-lily" style="--flowerX:50%;">
+            <div class="flower-stem"></div>
+            <div class="flower-leaf"></div>
+            <div class="flower-leaf right"></div>
+            <div class="flower-petal"></div>
+            <div class="flower-petal"></div>
+            <div class="flower-petal"></div>
+            <div class="flower-petal"></div>
+            <div class="flower-petal"></div>
+            <div class="flower-petal"></div>
+            <div class="flower-center"></div>
+        </div>
+
+    </div>
+
+    <div class="final-message">
+        <h2>One Pink Lily, Just for You, Wifey. ♡</h2>
+        <p>
+            Every petal comes together to make one beautiful lily, just like this little gift made especially for you.
+        </p>
+        <p>
+            You deserve kindness, patience, respect, and happiness.
+        </p>
+    </div>
+
+    <button class="final-close" onclick="closeFinale()">
+        Back to My Website 💗
+    </button>
+
+</div>
+
+<script>
+const visited = new Set();
+const totalButtons = 9;
+let finaleStarted = false;
+let petalInterval = null;
+
+function openGift() {
+    document.getElementById("giftMessage").classList.add("show");
+
+    document.getElementById("giftMessage").scrollIntoView({
+        behavior: "smooth",
+        block: "center"
+    });
+}
+
+function showLetter() {
+    document.getElementById("giftMessage").classList.remove("show");
+    document.getElementById("letter").classList.remove("hidden");
+
+    document.getElementById("letter").scrollIntoView({
+        behavior: "smooth",
+        block: "start"
+    });
+}
+
+function showAfterLetter() {
+    document.getElementById("letter").classList.add("hidden");
+    document.getElementById("surprises").classList.remove("hidden");
+
+    document.getElementById("surprises").scrollIntoView({
+        behavior: "smooth",
+        block: "start"
+    });
+}
+
+const messages = {
+    apology: {
+        title: "A Little Apology, Wifey 💌",
+        content: "My BAB, I'm sorry for the moments when my feelings came out the wrong way. I want to learn to communicate better, listen more, and understand you without making you feel pressured. Your feelings matter to me too."
+    },
+
+    garden: {
+        title: "A Lily Garden Just for You 🌷",
+        content: "Imagine a little garden full of pink lilies, soft sunshine, and peaceful moments. Every flower reminds me that something beautiful can grow when it's cared for with patience and kindness. This little garden is for my Wifey."
+    },
+
+    reasons: {
+        title: "Reasons You Matter to Me 💖",
+        content: "You matter because you're you, Alexia Belle. I appreciate your presence, your conversations, your little moments, your kindness, and the memories we make. You don't have to be perfect to be special to me."
+    },
+
+    hug: {
+        title: "A Virtual Hug for BAB 🫂",
+        content: "Here's a little virtual hug for you, Wifey. I hope it reminds you that you deserve comfort, understanding, and love. Whenever things feel difficult, I hope we can talk and support each other."
+    },
+
+    promises: {
+        title: "My Promises to My Wifey 🤞",
+        content: "I promise to keep working on my patience, to listen before reacting, to communicate honestly, to respect your space, and to show love through actions instead of only words. I want to keep growing with you, BAB."
+    },
+
+    missyou: {
+        title: "When I Miss You, BAB 💗",
+        content: "When I miss you, I think about our little moments and the things that make me happy. Even when we're busy or apart, I hope we remember to be kind, understanding, and supportive of each other."
+    },
+
+    meter: {
+        title: "BAB's Love Meter 💕",
+        content: "Love Meter: 1000000% ♡ It might be a silly number, but it's my little way of saying that you're very special to me, Wifey. Here's a million tiny pink hearts for you!"
+    },
+
+    flower: {
+        title: "A Flower Message for Alexia 🌸",
+        content: "If I could give you a garden, I'd fill it with pink lilies. If I could give you a message, I'd tell you that you deserve to be treated with kindness, respect, and care every single day. These lilies are for my Wifey."
+    },
+
+    magic: {
+        title: "A Little Pink Magic for BAB ✨",
+        content: "✨ A little sparkle for your day. 🌷 A little flower for your heart. 💗 A little reminder that you're special. And one little wish that we keep learning how to make each other happy. I love you, Wifey."
+    }
+};
+
+function visit(id) {
+    visited.add(id);
+
+    document.getElementById("messageTitle").textContent =
+        messages[id].title;
+
+    document.getElementById("messageContent").textContent =
+        messages[id].content;
+
+    document.getElementById("surpriseMessage").classList.add("show");
+
+    updateProgress();
+
+    document.getElementById("surpriseMessage").scrollIntoView({
+        behavior: "smooth",
+        block: "center"
+    });
+
+    if (visited.size === totalButtons && !finaleStarted) {
+        finaleStarted = true;
+
+        setTimeout(function() {
+            startFinale();
+        }, 1800);
+    }
+}
+
+function updateProgress() {
+    const percentage = (visited.size / totalButtons) * 100;
+
+    document.getElementById("progressBar").style.width =
+        percentage + "%";
+
+    document.getElementById("progressText").textContent =
+        visited.size + " of " + totalButtons + " surprises opened ♡";
+}
+
+function closeMessage() {
+    document.getElementById("surpriseMessage").classList.remove("show");
+}
+
+function startFinale() {
+    const finale = document.getElementById("finale");
+    const stage = document.getElementById("assemblyStage");
+
+    finale.classList.add("active");
+
+    stage.querySelectorAll(".assembly-petal").forEach(petal => {
+        petal.remove();
+    });
+
+    const flowerTargets = [
+        { x: 50, y: 42 }
+    ];
+
+    for (let flower = 0; flower < flowerTargets.length; flower++) {
+        const target = flowerTargets[flower];
+
+        for (let i = 0; i < 36; i++) {
+            const petal = document.createElement("div");
+            petal.className = "assembly-petal";
+
+            const angle = (i / 18) * Math.PI * 2;
+            const radius = 40 + Math.random() * 20;
+
+            const endX = target.x + Math.cos(angle) * radius / 5;
+            const endY = target.y + Math.sin(angle) * radius / 5;
+
+            petal.style.setProperty("--startX", Math.random() * 100 + "%");
+            petal.style.setProperty("--startY", Math.random() * 100 + "%");
+
+            petal.style.setProperty("--midX", (target.x + Math.cos(angle) * 18) + "%");
+            petal.style.setProperty("--midY", (target.y + Math.sin(angle) * 18) + "%");
+
+            petal.style.setProperty("--endX", endX + "%");
+            petal.style.setProperty("--endY", endY + "%");
+
+            petal.style.setProperty("--startRotate", Math.random() * 720 + "deg");
+            petal.style.setProperty("--midRotate", (angle * 180 / Math.PI) + "deg");
+            petal.style.setProperty("--endRotate", (angle * 180 / Math.PI) + "deg");
+
+            petal.style.animationDelay = (Math.random() * 1.5) + "s";
+
+            stage.appendChild(petal);
+        }
+    }
+
+    for (let i = 0; i < 55; i++) {
+        setTimeout(createFinalPetal, i * 100);
+    }
+
+    petalInterval = setInterval(function() {
+        if (finale.classList.contains("active")) {
+            createFinalPetal();
+        }
+    }, 300);
+}
+
+function createFinalPetal() {
+    const finale = document.getElementById("finale");
+
+    if (!finale.classList.contains("active")) {
+        return;
+    }
+
+    const petal = document.createElement("div");
+
+    petal.className = "falling-petal";
+    petal.textContent = ["🌸", "🌷", "💗", "♡", "✨"][Math.floor(Math.random() * 5)];
+
+    petal.style.left = Math.random() * 100 + "%";
+    petal.style.fontSize = (15 + Math.random() * 25) + "px";
+    petal.style.animationDuration = (4 + Math.random() * 5) + "s";
+
+    finale.appendChild(petal);
+
+    setTimeout(function() {
+        petal.remove();
+    }, 9000);
+}
+
+function closeFinale() {
+    document.getElementById("finale").classList.remove("active");
+
+    if (petalInterval) {
+        clearInterval(petalInterval);
+        petalInterval = null;
+    }
+}
+
+function createFloatingHearts() {
+    const background = document.getElementById("backgroundHearts");
+
+    setInterval(function() {
+        const heart = document.createElement("div");
+
+        heart.className = "heart-float";
+        heart.textContent = ["♡", "💗", "💕", "🌸"][Math.floor(Math.random() * 4)];
+
+        heart.style.left = Math.random() * 100 + "%";
+        heart.style.fontSize = (15 + Math.random() * 25) + "px";
+        heart.style.animationDuration = (6 + Math.random() * 6) + "s";
+
+        background.appendChild(heart);
+
+        setTimeout(function() {
+            heart.remove();
+        }, 12000);
+    }, 500);
+}
+
+createFloatingHearts();
+</script>
+
+</body>
+</html>
